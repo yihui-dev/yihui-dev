@@ -1,5 +1,8 @@
 # Hi, I'm Yihui / 熠辉 👋
 
+[![Total Stars](https://img.shields.io/github/stars/yihui-dev?affiliations=OWNER&style=flat-square&logo=github&label=Total%20Stars&color=2563EB)](https://github.com/yihui-dev?tab=repositories&sort=stargazers)
+[![Followers](https://img.shields.io/github/followers/yihui-dev?style=flat-square&logo=github&label=Followers&color=111827)](https://github.com/yihui-dev?tab=followers)
+
 **Independent developer and full-stack engineer building practical AI products, creative tools, and reusable Agent Skills.**
 
 [中文](./README.zh-CN.md) · [Website](https://skillry.dev/) · [X](https://x.com/yihui_indie) · [YouTube](https://www.youtube.com/@yihui_indie) · [Bilibili](https://space.bilibili.com/39930228)
@@ -22,6 +25,7 @@ I've spent 10 years building for the web. Today I work at the intersection of AI
 
 ## Public projects
 
+- 🧠 **[YihuiMind](https://github.com/yihui-dev/yihuimind)** — An open-source, agent-native personal project workspace uniting a Markdown knowledge base, mainline board, timeline, whiteboard, and 22 native MCP tools with zero-config PGlite.
 - 🎬 **[ChatCut Skills](https://github.com/yihui-dev/yh-chatcut-skills)** — Open-source video skills for ChatCut editing and timestamp-accurate SRT generation.
 - 🎥 **[awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos)** — A collection of videos made with Claude Opus 5.5 and the prompts behind them, with live remakes on Skillry.
 - ✨ **[awesome-fable5-5-videos](https://github.com/yihui-dev/awesome-fable5-5-videos)** — A collection of videos made with Claude Fable 5.5, with creator-shared prompts and links to the original posts.

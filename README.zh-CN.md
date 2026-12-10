@@ -1,5 +1,8 @@
 # 你好，我是熠辉 / Yihui 👋
 
+[![Total Stars](https://img.shields.io/github/stars/yihui-dev?affiliations=OWNER&style=flat-square&logo=github&label=Total%20Stars&color=2563EB)](https://github.com/yihui-dev?tab=repositories&sort=stargazers)
+[![Followers](https://img.shields.io/github/followers/yihui-dev?style=flat-square&logo=github&label=Followers&color=111827)](https://github.com/yihui-dev?tab=followers)
+
 **独立开发者与全栈工程师，专注构建实用的 AI 产品、创作工具与可复用的 Agent Skills。**
 
 [English](./README.md) · [网站](https://skillry.dev/) · [X](https://x.com/yihui_indie) · [YouTube](https://www.youtube.com/@yihui_indie) · [哔哩哔哩](https://space.bilibili.com/39930228)
@@ -22,6 +25,7 @@
 
 ## 公开项目
 
+- 🧠 **[YihuiMind](https://github.com/yihui-dev/yihuimind)** — 开源的 Agent-Native 个人项目工作台，把 Markdown 知识库、主线看板、时间线、白板与 22 个原生 MCP 工具整合在一起，内置 PGlite 开箱即用。
 - 🎬 **[ChatCut Skills](https://github.com/yihui-dev/yh-chatcut-skills)** — 用于 ChatCut 视频剪辑与精确时间戳 SRT 字幕生成的开源 Skills。
 - 🎥 **[awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos)** — Claude Opus 5.5 视频作品与提示词合集，附 Skillry 在线复刻示例。
 - ✨ **[awesome-fable5-5-videos](https://github.com/yihui-dev/awesome-fable5-5-videos)** — Claude Fable 5.5 视频作品合集，附创作者分享的提示词与原帖链接。
