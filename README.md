@@ -2,7 +2,7 @@
 
 **Independent developer and full-stack engineer building practical AI products, creative tools, and reusable Agent Skills.**
 
-[中文](./README.zh-CN.md) · [Website](https://happyaicoding.com/) · [X](https://x.com/yihui_indie) · [YouTube](https://www.youtube.com/@yihui_indie) · [Bilibili](https://space.bilibili.com/39930228)
+[中文](./README.zh-CN.md) · [Website](https://skillry.dev/) · [X](https://x.com/yihui_indie) · [YouTube](https://www.youtube.com/@yihui_indie) · [Bilibili](https://space.bilibili.com/39930228)
 
 I've spent 10 years building for the web. Today I work at the intersection of AI, video creation, and coding agents. I usually start with a real workflow, ship it as a product, then turn what works into reusable tools, Skills, and documentation.
 
@@ -17,10 +17,8 @@ I've spent 10 years building for the web. Today I work at the intersection of AI
 ## Products & experiments
 
 - 🎨 **[Skillry](https://skillry.dev/)** — An AI skill marketplace with an eye for design. Discover, preview, and install practical Agent Skills for creating presentations, websites, videos, and images.
-
 - 🎞️ **[MkBoard](https://mkboard.app/)** — A desktop storyboard agent that turns scripts into editable shot plans and generated B-roll assets.
 - ✨ **[MkAnime](https://mkanime.ai/)** — An all-in-one AI anime studio for scripts, storyboards, characters, dubbing, and export.
-- 🧑‍💻 **[Happy AI Coding](https://happyaicoding.com/)** — Practical, project-based AI coding courses for people who want to turn ideas into working products.
 
 ## Public projects
 
